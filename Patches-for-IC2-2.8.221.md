@@ -18,4 +18,4 @@
 - Corrected the Near-Depleted Uranium Cell's recipe output size to 8
 - Corrected the statistics of the Energy and Lapotron crystals in the classic profile
 - Fixed a bug which displayed all non-fluid classic cell recipes in the [same recipe category](https://imgur.com/a/qkECYYD)
-- Fixed issue JEI Transfer Handler for Batch Crafter forcing a client to re-open the GUI to change the recipe after setting one with JEI. Possibly fixes similar issues due to added compatibility of transferring Arrays over the network.
+- Fixed issue JEI Transfer Handler for Batch Crafter forcing a client to re-open the GUI to change the recipe after setting one with JEI.
