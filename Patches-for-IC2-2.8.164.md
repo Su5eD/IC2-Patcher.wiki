@@ -1,4 +1,5 @@
 # List of patches for IndustrialCraft 2 2.8.164
+## Bug Fixes
 - Fixed issue [0002205](https://bt.industrial-craft.net/view.php?id=2205): Jetpack mode on Quantum Suit not disableable  
 - Fixed issue [0002749](https://bt.industrial-craft.net/view.php?id=2749) / [0002582](https://bt.industrial-craft.net/view.php?id=2582) Batch Crafter Dupe with too many overclockers
 - Fixed issue [0002694](https://bt.industrial-craft.net/view.php?id=2694) / [0002575](https://bt.industrial-craft.net/view.php?id=2575) Batch Crafter NBT Dupe.
